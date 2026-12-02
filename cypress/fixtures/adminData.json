@@ -1,0 +1,18 @@
+{
+    "users": [
+        {
+            "username": "cypressuser1",
+            "password": "QaTest123!",
+            "role": "ESS",
+            "employeeName": "James Butler",
+            "status": "Enabled"
+        },
+        {
+            "username": "cypressuser2",
+            "password": "QaTest123!",
+            "role": "Admin",
+            "employeeName": "James Butler",
+            "status": "Enabled"
+        }
+    ]
+}
